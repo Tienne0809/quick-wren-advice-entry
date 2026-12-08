@@ -1,6 +1,8 @@
 import os
 
-LINE = "Start over with what you still have: make the bed, make the call, take one small kind step today, then again tomorrow."
+FIRST_HALF = "Start over with what you still have: make the bed, make the call, "
+SECOND_HALF = "take one small kind step today, then again tomorrow."
+LINE = FIRST_HALF + SECOND_HALF
 
 
 def main():
